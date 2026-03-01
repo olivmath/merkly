@@ -89,7 +89,7 @@ def validate_leafs(leafs: List[str]):
     size = len(leafs)
 
     if size < 2:
-        raise Exception("Invalid size, need > 2")
+        raise Exception("Invalid size, need >= 2")
 
     a = isinstance(leafs, List)
     b = all(isinstance(leaf, str) for leaf in leafs)
